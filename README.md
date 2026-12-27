@@ -93,7 +93,7 @@ A live site needs a production key, which needs a plan. A free key is for trying
 
 ## Limits
 
-- [Limits and quota](https://oushodh.dev/docs/rate-limits): a free account has 300 requests a month and 10 a minute.
+- [Limits and quota](https://oushodh.dev/docs/rate-limits): a free account has 300 requests a month, 10 a minute, and 30 searches a minute.
   Each search and each product page is one request.
 - [What you may store](https://oushodh.dev/docs/what-you-may-store): IDs and your own records, not a copy of the answers.
 
